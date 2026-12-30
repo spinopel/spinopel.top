@@ -2,7 +2,7 @@
 <html amp lang="en">
 <head>
 <meta CHARSET="utf-8">
-<title>SpinOpel | Programmer - DIY specialist - Musician - Gamer</title>
+<title>SpinOpel | Musician - Field recordist - Programmer - DIYer - Gamer</title>
 <link REL="canonical" HREF="https://spinopel.top/">
 <meta name="viewport" CONTENT="width=device-width,minimum-scale=1,initial-scale=1">
 <style amp-boilerplate>
@@ -101,7 +101,7 @@ body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:non
 <header>
   <amp-img src="https://spinopel.top/assets/img/logo-spinopel.png" width="480" height="480" layout="responsive"></amp-img>
   <h1>SpinOpel</h1>
-  <h2>Content creator - programmer - DIY specialist - musician - gamer</h2>
+  <h2>Content creator - Musician - Field recordist - Programmer - DIY enthusiast - Gamer</h2>
   <button CLASS="hamburger" on="tap:sidebar-desktop.toggle" aria-label="Click to open sidebar"> = </button>
 </header>
 <main>
@@ -110,7 +110,7 @@ body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:non
   </aside>
   <article>
     <h1>Main content</h1>
-    <p CLASS="previewOnly"> I create content of various types (gaming, music, programming, electronics). </p>
+    <p CLASS="previewOnly"> Royalty-free music (CC BY 4.0) for videos and games, a library of 1,000 field recordings, open-source code in PHP/Kotlin/JS, and a browser-based PC game. </p>
     <h2>Social media</h2>
     <div>
       <amp-social-share class="rounded" aria-label="Share on Facebook" type="facebook" data-param-app_id="61557661347951" width="48" height="48"></amp-social-share>
@@ -128,14 +128,14 @@ body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:non
     <nav toolbar="(min-width: 784px)" toolbar-target="target-element-desktop">
       <ul>
         <li> <a HREF="https://spinopel.top/">Home</a> </li>
-        <li> <a HREF="https://spinopel.top/gaming/">Gaming</a> </li>
-        <li> <a HREF="https://spinopel.top/music/">Music</a> </li>
-        <li> <a HREF="https://spinopel.top/field-recording/">Field recording</a> </li>
-        <li> <a HREF="https://spinopel.top/radio/">Radio</a> </li>
-        <li> <a HREF="https://spinopel.top/programming/">Programming</a> </li>
-        <li> <a HREF="https://spinopel.top/electronics/">Electronics</a> </li>
-        <li> <a HREF="https://spinopel.top/services/">Services</a> </li>
-        <li> <a HREF="https://spinopel.top/about/">About</a> </li>
+        <li> <a HREF="https://spinopel.top/music">Music</a> </li>
+        <li> <a HREF="https://spinopel.top/field-recording">Field recording</a> </li>
+        <li> <a HREF="https://spinopel.top/radio">Radio</a> </li>
+        <li> <a HREF="https://spinopel.top/programming">Programming</a> </li>
+        <li> <a HREF="https://spinopel.top/electronics">Electronics</a> </li>
+        <li> <a HREF="https://spinopel.top/gaming">Gaming</a> </li>
+        <li> <a HREF="https://spinopel.top/services">Services</a> </li>
+        <li> <a HREF="https://spinopel.top/about">About</a> </li>
       </ul>
     </nav>
   </amp-sidebar>
